@@ -1,0 +1,5 @@
+raw/
+outputs/
+reference/
+__pycache__/
+.pytest_cache/
